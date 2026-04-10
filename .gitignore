@@ -1,0 +1,4 @@
+node_modules
+.env
+chart.mmd
+/analyse

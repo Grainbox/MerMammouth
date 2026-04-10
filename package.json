@@ -1,0 +1,17 @@
+{
+  "name": "mammouth",
+  "version": "1.0.0",
+  "description": "analyse agent",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+	"start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@mariozechner/pi-agent-core": "^0.66.1",
+    "dotenv": "^17.4.1"
+  }
+}
